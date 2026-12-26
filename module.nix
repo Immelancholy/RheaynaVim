@@ -19,13 +19,7 @@ inputs:
 
   # choose a directory for your config.
   config.settings.config_directory = ./nvim/.;
-  config.package =
-    inputs.neovim-nightly-overlay.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs
-      (oa: {
-        postInstall = oa.postInstall + ''
-          rm $out/share/applications/nvim.desktop
-        '';
-      });
+  config.package = inputs.neovim-nightly-overlay.packages.${pkgs.stdenv.hostPlatform.system}.default;
 
   # you can also use an impure path!
   # config.settings.config_directory = lib.generators.mkLuaInline "vim.fn.stdpath('config')";
@@ -113,7 +107,7 @@ inputs:
   config.specs.nix = {
     data = null;
     runtimePkgs = with pkgs; [
-      nixd
+      inputs.nixd.packages.${pkgs.stdenv.hostPlatform.system}.default
       nixfmt
     ];
   };
@@ -230,7 +224,6 @@ inputs:
       jj-nvim
       lazyjj-nvim
       oil-nvim
-      cord-nvim
       git-blame-nvim
       indent-blankline-nvim
       nvim-dap-virtual-text
@@ -272,6 +265,7 @@ inputs:
       config.nvim-lib.neovimPlugins.nvim-autopairs
       config.nvim-lib.neovimPlugins.conform
       config.nvim-lib.neovimPlugins.quickbuf
+      config.nvim-lib.neovimPlugins.cord-nvim
     ];
   };
 

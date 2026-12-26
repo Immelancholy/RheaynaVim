@@ -49,12 +49,17 @@
     url = "github:tjgao/quickbuf.nvim";
     flake = false;
   };
+  inputs.plugins-cord-nvim = {
+    url = "github:vyfor/cord.nvim";
+    flake = false;
+  };
   inputs = {
     git-hooks.url = "github:cachix/git-hooks.nix";
     neovim-nightly-overlay = {
       url = "github:nix-community/neovim-nightly-overlay";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nixd.url = "github:nix-community/nixd";
     rust-overlay.url = "github:oxalica/rust-overlay";
   };
   outputs =
