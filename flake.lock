@@ -206,6 +206,22 @@
         "type": "github"
       }
     },
+    "plugins-cord-nvim": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798215787,
+        "narHash": "sha256-dDcZ3N6RTX6RgnWrIRYFRvod7ioPoStMHyajx3XaZzo=",
+        "owner": "vyfor",
+        "repo": "cord.nvim",
+        "rev": "f76c0b5673ce4ef32bf8ca52974ae7f3a98b6948",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vyfor",
+        "repo": "cord.nvim",
+        "type": "github"
+      }
+    },
     "plugins-lze": {
       "flake": false,
       "locked": {
@@ -327,6 +343,7 @@
         "plugins-atone": "plugins-atone",
         "plugins-conflict-marker": "plugins-conflict-marker",
         "plugins-conform": "plugins-conform",
+        "plugins-cord-nvim": "plugins-cord-nvim",
         "plugins-lze": "plugins-lze",
         "plugins-lzextras": "plugins-lzextras",
         "plugins-mole": "plugins-mole",
